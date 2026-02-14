@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Generator</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="shortcut icon" href="./images/favicon.jpeg" type="image/x-icon">
+    <style type="text/tailwindcss">
+        @theme {
+            --animate-shake: shake 0.1s linear 10;
+
+            @keyframes shake {
+
+                0%,
+                50%,
+                100% {
+                    transform: translateX(0);
+                }
+
+                25% {
+                    transform: translate(-2px);
+                }
+                75% {
+                    transform: translateX(2px);
+                }
+            }
+        }
+    </style>
+
+</head>
+
+<body class="bg-slate-900 font-mono">
+    <div class="flex items-center justify-center h-screen flex-col">
+        <div class="bg-white p-8 rounded">
+            <h1 class="text-xl text-gray-900 font-semibold mb-4">Enter Your Text Or URL</h1>
+            <input type="text" placeholder="Text or URL"
+                class="w-full text-gray-700 font-medium border rounded-sm px-2 py-1 mb-4" id="qrText">
+            <button
+                class="bg-purple-500 px-6 py-2 rounded-xl text-white font-semibold hover:bg-purple-700 transition-all duration-300 block w-full cursor-pointer mb-4"
+                onclick="generateQR()">Generate
+                QR Code
+            </button>
+            <div id="imgBox">
+                <img src="" id="qrImage">
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
