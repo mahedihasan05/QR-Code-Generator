@@ -10,5 +10,6 @@ function generateQR(){
         setTimeout(()=> {
             qrText.classList.remove("animate-shake");
         }, 1000);
+        qrImage.src = "";
     }
 }
